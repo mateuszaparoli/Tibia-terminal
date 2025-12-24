@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/TibiaTerminal.dir/src/Map.cpp.o CMakeFiles/TibiaTerminal.dir/src/main.cpp.o -o TibiaTerminal  -lcurses /usr/lib/x86_64-linux-gnu/libform.so 
